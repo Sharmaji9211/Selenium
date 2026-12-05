@@ -1,3 +1,4 @@
+
 package dropdowns;
 
 import java.util.List;
@@ -31,7 +32,7 @@ public class SelectDropDown {
 	       
 //	       Capture the options from the dropdown
 	       
-	       List<WebElement> options =drpCountry.getOptions();
+	       List<WebElement> options = drpCountry.getOptions();
 	       System.out.println("Total number of options "+options.size());
 	       
 	       for(int i=0;i<options.size();i++) {

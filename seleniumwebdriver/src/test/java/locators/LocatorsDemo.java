@@ -24,9 +24,10 @@ public class LocatorsDemo {
 //		List<WebElement> headerslinks = driver.findElements(By.className("nav-item"));
 //		System.err.println("Total Elements : "+headerslinks.size());
 //		List<WebElement> links= driver.findElements(By.tagName("a"));?
-//		System.out.println("Total Links on werbpages "+links.size());
+//		System.out.println("Total Links on webpages "+links.size());
+		
 		List<WebElement> img = driver.findElements(By.tagName("img"));
-		System.out.println("Total imgaes on werbpages "+img.size());
+		System.out.println("Total imgaes on webpages "+img.size());
 		
 	}
 
